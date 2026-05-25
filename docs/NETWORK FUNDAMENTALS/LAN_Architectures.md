@@ -130,3 +130,38 @@ SOHO (SMALL OFFICE / HOME OFFICE)
 ![image](https://github.com/psaumur/CCNA/assets/106411237/c9edf179-f333-4fec-9e95-ee291b5eb84c)
 
 ![image](https://github.com/psaumur/CCNA/assets/106411237/7d606552-8939-41c1-ad85-13face1d27f5)
+
+---
+
+## Campus LAN Topologies
+
+### Two-Tier (Collapsed Core) Architecture
+The Two-Tier LAN architecture is designed for small-to-medium-sized networks. It consolidates the network structure into two hierarchical layers:
+- **Access Layer:** Where end-user devices (PCs, laptops, printers, IP phones, access points) connect to the network. Switches in this layer generally perform Layer 2 switching, QoS classification/marking, and security policies (Port Security, DHCP Snooping, Dynamic ARP Inspection).
+- **Distribution (Collapsed Core) Layer:** Combines the functions of the Distribution Layer and the Core Layer into one. It aggregates connections from the Access Layer, serves as the routing boundary (Layer 3 switching, routing protocols, inter-VLAN routing, and ACLs), and connects to WAN/Internet services.
+
+### Three-Tier Architecture
+The Three-Tier LAN architecture is designed for larger networks (e.g., enterprise campus networks with multiple buildings). It introduces a dedicated third layer to ensure high-performance scaling:
+- **Access Layer:** End-user connectivity, Layer 2 boundary, security and QoS features.
+- **Distribution Layer:** Aggregates Access Layer switches. Performs Layer 3 routing, security access control, and policy-based traffic flow control. It prevents Access Layer issues from impacting the Core Layer.
+- **Core Layer:** Connects multiple Distribution Layer modules together. The primary objective is **high-speed packet transport (switching/routing)**. CPU-intensive operations (such as deep packet inspection, security filtering, and complex QoS markings) are avoided here to optimize forwarding speed. It uses Layer 3 links exclusively (no STP).
+
+### Spine-Leaf Architecture (Data Center CLOS)
+The Spine-Leaf architecture is the modern standard for data centers, replacing traditional three-tier designs to optimize performance for high-volume **East-West traffic** (server-to-server traffic inside the data center):
+- **Leaf Switches:** Connect to endpoints (servers, storage arrays, firewalls). Every Leaf switch is connected to every Spine switch. Leaf switches do not connect to other Leaf switches.
+- **Spine Switches:** Form the high-speed backbone. Spine switches only connect to Leaf switches and do not connect to each other.
+- **Traffic Patterns:** All endpoints are separated by exactly two hops (Leaf-to-Spine-to-Leaf), which provides consistent, predictable latency. Dynamic routing (ECMP - Equal Cost Multi-Pathing) balances traffic across all available paths.
+
+### Comparison Table
+
+| Architecture | Key Layers | Primary Traffic Flow | Latency Characteristics | Target Environment |
+| --- | --- | --- | --- | --- |
+| **Two-Tier** | Access, Distribution (Collapsed Core) | North-South (Client-to-Server) | Low-to-Medium (simple path) | Small-to-Medium offices, SOHO |
+| **Three-Tier** | Access, Distribution, Core | North-South (Client-to-Server) | Variable (depends on path/hops) | Large Campus, Enterprise offices |
+| **Spine-Leaf** | Leaf, Spine | East-West (Server-to-Server) | Extremely low, predictable & consistent | Modern Data Centers, Cloud environments |
+
+### When to Use Each
+- **Use Two-Tier (Collapsed Core)** when the network is relatively small (typically fewer than 3-4 distribution blocks/buildings) and budget/complexity must be kept low while maintaining redundancy.
+- **Use Three-Tier (Core-Distribution-Access)** when the campus spans multiple buildings or large floors where aggregating traffic onto a dedicated, high-speed core backbone is necessary to scale and avoid full-mesh connectivity between distribution switches.
+- **Use Spine-Leaf** in virtualization-heavy or cloud data center environments where servers constantly communicate with each other (East-West traffic) and require predictable, ultra-low latency.
+

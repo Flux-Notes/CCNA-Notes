@@ -199,3 +199,60 @@ Fiber-Optic:
 - No vulnerability to EMI.
 - SFP ports are more expensive than RJ45 ports (single-mode is more expensive than multimode).
 - Does not emit any signal outside of the cable (no security risk).
+
+---
+
+## Power over Ethernet (PoE)
+
+### What is PoE?
+Power over Ethernet (PoE) is a technology that allows network cables (UTP) to carry electrical power alongside data traffic. This eliminates the need for a separate external power outlet and power adapter for each connected network device.
+
+### IEEE PoE Standards
+There are three main IEEE standards for PoE, which dictate maximum power delivered by the switch (PSE) and received by the end device (PD):
+
+| Standard | Common Name | Max Power (at PSE Port) | Max Power (at PD) | Supported Wire Pairs |
+| --- | --- | --- | --- | --- |
+| **IEEE 802.3af** | PoE (Type 1) | 15.4 W | 12.95 W | 2 pairs (10/100) or 4 pairs (1G) |
+| **IEEE 802.3at** | PoE+ (Type 2) | 30.0 W | 25.5 W | 2 pairs or 4 pairs |
+| **IEEE 802.3bt** | UPOE / PoE++ (Type 3) | 60.0 W | 51.0 W | 4 pairs |
+| **IEEE 802.3bt** | High-Power PoE (Type 4) | 90.0 - 100.0 W | 71.3 - 90.0 W | 4 pairs |
+
+### PoE Classes
+PoE devices negotiate their power needs based on power classes (Class 0 through Class 8):
+- **Class 0:** Default (up to 15.4W at PSE)
+- **Class 1:** Very low power (up to 4.0W at PSE)
+- **Class 2:** Low power (up to 7.0W at PSE)
+- **Class 3:** Mid power (up to 15.4W at PSE)
+- **Class 4:** High power / PoE+ (up to 30W at PSE)
+- **Class 5 to 8:** Very high power / PoE++ (up to 45W - 90W at PSE)
+
+### PSE vs PD
+- **Power Sourcing Equipment (PSE):** The device that provides power down the Ethernet cable. Typically a PoE-enabled **Switch** (Endspan) or a PoE **Injector** (Midspan).
+- **Powered Device (PD):** The device that receives and consumes the power. Examples include **IP Phones**, **Wireless Access Points (APs)**, and **IP Security Cameras**.
+
+### PoE Switch Configuration on Cisco IOS
+By default, Cisco switchports automatically detect if a connected device is a PD and supply the appropriate power class. However, you can manage and monitor PoE using the CLI:
+
+#### Monitoring PoE Status
+- `show power inline`: Displays the overall PoE budget, consumed power, and per-port PoE status.
+- `show power inline gigabitethernet0/1`: Displays detailed PoE information for a specific interface.
+
+#### Cisco IOS CLI Commands
+```default
+SW1# configure terminal
+SW1(config)# interface gigabitethernet0/1
+
+! Disable PoE on the port completely
+SW1(config-if)# power inline never
+
+! Restore default auto-detection (recommended)
+SW1(config-if)# power inline auto
+
+! Optionally restrict/limit maximum wattage to the port (e.g., limit to 15.4W)
+SW1(config-if)# power inline consumption 15400
+```
+
+### Common PoE Use Cases
+- **IP Phones:** Can be placed anywhere without needing AC power outlets, allowing easy desktop deployment.
+- **Wireless Access Points (APs):** Typically mounted on ceilings or high walls where AC power outlets are unavailable or difficult to install.
+- **IP Cameras:** Often installed in outdoor or remote locations for surveillance without requiring nearby power sources.

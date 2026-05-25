@@ -128,3 +128,83 @@ CHEF
 MEMORIZE THIS CHART FOR THE CCNA
 
 ![image](https://github.com/psaumur/CCNA/assets/106411237/a4d212e6-df46-45d1-a2ca-3e55220c4b5c)
+
+## TERRAFORM
+
+- TERRAFORM is an open-source, Infrastructure as Code (IaC) provisioning tool developed by HashiCorp.
+- It is designed to provision, manage, and scale infrastructure resources across various cloud platforms (AWS, Azure, GCP) as well as on-premise infrastructure.
+- Terraform is **declarative**. You define the desired end state of your infrastructure, and Terraform determines the steps required to transition the current state to the desired state.
+- Terraform is written in Go and uses **HCL (HashiCorp Configuration Language)** to write configurations.
+
+---
+
+### HOW TERRAFORM DIFFERS FROM ANSIBLE/PUPPET/CHEF
+- **Provisioning vs Configuration Management:**
+    - Terraform is primarily a **provisioning tool**. It is used to create, destroy, and lifecycle-manage the core infrastructure (e.g., VMs, subnets, routers, firewalls, load balancers, DNS records).
+    - Ansible, Puppet, and Chef are **configuration management tools**. They are used to manage the software, files, services, and configurations *inside* the OS or on the devices once they have already been provisioned.
+- **State Management:**
+    - Terraform is stateful and relies on a **state file** to keep track of managed infrastructure.
+    - Ansible is stateless and does not maintain a file tracking what it previously configured.
+- **Push vs Pull:**
+    - Ansible uses a Push model; Puppet/Chef use a Pull model.
+    - Terraform is **API-driven** (orchestration). It translates your HCL configuration into REST API requests to communicate directly with platforms (using a push-like mechanism through provider APIs).
+
+---
+
+### INFRASTRUCTURE AS CODE (IaC) CONCEPT
+- Infrastructure as Code (IaC) is the practice of managing and provisioning infrastructure through machine-readable definition files (code), rather than manual hardware configuration or interactive configuration tools.
+- **Benefits of IaC:**
+    - **Speed and Efficiency:** Rapid deployments of complex environments.
+    - **Consistency:** Eliminates human error and differences between test/production environments.
+    - **Version Control:** Infrastructure configuration files can be committed to Git, enabling rollbacks, pull requests, and audit logs of changes.
+    - **Reusability:** Templates can be shared and deployed repeatedly across different regions or tenants.
+
+---
+
+### HCL (HASHICORP CONFIGURATION LANGUAGE) BASICS
+- HCL is designed to be human-readable and machine-friendly.
+- A typical HCL file (.tf) consists of blocks, arguments, and expressions:
+
+```hcl
+! Example HCL syntax
+provider "aws" {
+  region = "us-west-2"
+}
+
+resource "aws_vpc" "ccna_vpc" {
+  cidr_block           = "10.0.0.0/16"
+  enable_dns_hostnames = true
+
+  tags = {
+    Name = "CCNA-Notes-VPC"
+  }
+}
+```
+
+- **Blocks:** Container objects (e.g., `provider`, `resource`).
+- **Arguments:** Assign a value to a name (e.g., `cidr_block = "10.0.0.0/16"`).
+- **Labels:** Follow the block type (e.g., `"aws_vpc"` is the resource type, and `"ccna_vpc"` is the local resource name).
+
+---
+
+### TERRAFORM VS ANSIBLE FOR NETWORK AUTOMATION
+
+| Comparison Feature | Terraform | Ansible |
+| --- | --- | --- |
+| **Primary Focus** | Infrastructure Provisioning & Orchestration | Device Configuration & Task Automation |
+| **State File** | Yes (tracks actual state in `terraform.tfstate`) | No (assumes state or performs ad-hoc checks) |
+| **Language** | HCL (HashiCorp Configuration Language) | YAML (Yet Another Markup Language) |
+| **Device Interaction** | REST APIs / SDKs via Providers | SSH (Netconf/Restconf) / Ansible modules |
+| **Best Used For** | Spin up cloud networks, VPCs, subnets, VM routers | Configure VLANs, interfaces, routing on switches |
+
+- **Best Practice:** Many modern DevOps and NetDevOps teams use both tools together:
+    1. **Terraform** is used to build the physical/virtual network topology (creating the routing tables, VPC subnets, and starting the virtual routers/switches).
+    2. **Ansible** is then used to connect inside the routers/switches to configure interface parameters, access-lists, OSPF settings, and NTP servers.
+
+---
+
+### KEY TERMS TO MEMORIZE
+- **PROVIDERS:** Plugins that translate HCL resource declarations into API calls to interface with specific cloud/network platforms (e.g., `aws`, `azure`, `iosxe`, `aci`).
+- **RESOURCES:** The physical or virtual components of your infrastructure defined in code (e.g., a subnet, an interface, a VM, a security rule).
+- **STATE FILE:** A JSON file (`terraform.tfstate`) that acts as Terraform's database. It maps your configuration code directly to real-world resources and stores metadata about the infrastructure.
+
