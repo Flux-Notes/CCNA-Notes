@@ -1,0 +1,126 @@
+site_name: "CCNA Notes"
+site_url: https://flux-notes.github.io/CCNA-Notes/
+repo_url: https://github.com/Flux-Notes/CCNA-Notes
+repo_name: GitHub
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/white-balance-sunny
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+nav:
+  - 🏠 Home: index.md
+  - 🌐 Network Fundamentals:
+    - Network Devices: NETWORK FUNDAMENTALS/Network_Devices.md
+    - Interfaces and Cables: NETWORK FUNDAMENTALS/Interfaces_and_Cables.md
+    - OSI Model & TCP Suite: NETWORK FUNDAMENTALS/OSI_Model_TCPSuite.md
+    - Ethernet LAN Switching Part 1: NETWORK FUNDAMENTALS/Ethernet_LAN_Switching_Part1.md
+    - Ethernet LAN Switching Part 2: NETWORK FUNDAMENTALS/Ethernet_LAN_Switching_Part2.md
+    - IPv4 Addressing Part 1: NETWORK FUNDAMENTALS/IPv4_Addressing_Part1.md
+    - IPv4 Addressing Part 2: NETWORK FUNDAMENTALS/IPv4_Addressing_Part2.md
+    - Subnetting Part 1: NETWORK FUNDAMENTALS/Subnetting_Part1.md
+    - Subnetting Part 2: NETWORK FUNDAMENTALS/Subnetting_Part2.md
+    - Subnetting VLSM Part 3: NETWORK FUNDAMENTALS/Subnetting_VLSM_Part3.md
+    - The IPv4 Header: NETWORK FUNDAMENTALS/The_IPv4_Header.md
+    - TCP and UDP: NETWORK FUNDAMENTALS/TCP_and_UDP.md
+    - IPv6 Part 1: NETWORK FUNDAMENTALS/IPv6_Part1.md
+    - IPv6 Part 2: NETWORK FUNDAMENTALS/IPv6_Part2.md
+    - IPv6 Part 3: NETWORK FUNDAMENTALS/IPv6_Part3.md
+    - LAN Architectures: NETWORK FUNDAMENTALS/LAN_Architectures.md
+    - WAN Architectures: NETWORK FUNDAMENTALS/WAN_Architectures.md
+    - Virtualization & Cloud Part 1: NETWORK FUNDAMENTALS/Virtualizations_and_Cloud_Part1.md
+    - Virtualization Containers: NETWORK FUNDAMENTALS/Virtualization_Containers.md
+    - Virtualization VRF Part 3: NETWORK FUNDAMENTALS/Virtualization_VRF_Part3.md
+    - Client OS IP Verification: NETWORK FUNDAMENTALS/Client_OS_IP_Verification.md
+  - 🔌 Network Access:
+    - Switch Interfaces: NETWORK ACCESS/Switch_Interfaces.md
+    - VLAN Part 1: NETWORK ACCESS/VLAN_Part1.md
+    - VLAN Part 2: NETWORK ACCESS/VLAN_Part2.md
+    - VLAN Part 3: NETWORK ACCESS/VLAN_Part3.md
+    - DTP & VTP: NETWORK ACCESS/DTP_VTP.md
+    - Spanning Tree Protocol Part 1: NETWORK ACCESS/Spanning_Tree_Protocol_Part1.md
+    - Spanning Tree Protocol Part 2: NETWORK ACCESS/Spanning_Tree_Protocol_Part2.md
+    - Rapid Spanning Tree Protocol: NETWORK ACCESS/Rapid_Spanning_Tree_Protocol.md
+    - EtherChannel: NETWORK ACCESS/Etherchannel.md
+    - CDP and LLDP: NETWORK ACCESS/CDP_and_LLDP.md
+    - QoS - Voice LAN: NETWORK ACCESS/QoS_VoiceLan.md
+    - Wireless Fundamentals: NETWORK ACCESS/Wireless_Fundamentals.md
+    - Wireless Architectures: NETWORK ACCESS/Wireless_Architecutres.md
+    - Wireless Security: NETWORK ACCESS/Wireless_Security.md
+    - Wireless Configuration: NETWORK ACCESS/Wireless_Configuration.md
+  - 🛣️ IP Connectivity:
+    - Routing Fundamentals Part 1: IP CONNECTIVITY/Routing_Fundamentals_Part1.md
+    - Static Routing Part 2: IP CONNECTIVITY/Static_Routing_Part2.md
+    - Dynamic Routing: IP CONNECTIVITY/DynamicRouting.md
+    - RIP and EIGRP: IP CONNECTIVITY/RIP_and_EIGRP.md
+    - OSPF Part 1: IP CONNECTIVITY/OSPF_Part1.md
+    - OSPF Part 2: IP CONNECTIVITY/OSPF_Part2.md
+    - OSPF Part 3: IP CONNECTIVITY/OSPF_Part3.md
+    - First Hop Redundancy Protocols: IP CONNECTIVITY/First_Hop_Redundancy_Protocols.md
+    - Life of a Packet: IP CONNECTIVITY/Life_of_a_Packet.md
+  - ⚙️ IP Services:
+    - DNS: IP SERVICES/DNS.md
+    - DHCP: IP SERVICES/DHCP.md
+    - NAT Static Part 1: IP SERVICES/NAT_Static_Part1.md
+    - NAT Dynamic Part 2: IP SERVICES/NAT_Dynamic_Part2.md
+    - NTP: IP SERVICES/NTP.md
+    - SNMP: IP SERVICES/SNMP.md
+    - SYSLOG: IP SERVICES/SYSLOG.md
+    - FTP and TFTP: IP SERVICES/FTP_and_TFTP.md
+    - SSH: IP SERVICES/SSH.md
+    - QoS - Quality of Service: IP SERVICES/QoS_Quality_of_Service.md
+  - 🔒 Security Fundamentals:
+    - Security Fundamentals: SECURITY FUNDAMENTALS/Security_Fundamentals.md
+    - Standard Access Control Lists: SECURITY FUNDAMENTALS/Standard_Access_Control_Lists.md
+    - Extended Access Control Lists: SECURITY FUNDAMENTALS/Extended_Access_Control_Lists.md
+    - AAA, TACACS & RADIUS: SECURITY FUNDAMENTALS/AAA_TACACS_RADIUS.md
+    - Port Security: SECURITY FUNDAMENTALS/Port_Security.md
+    - DHCP Snooping: SECURITY FUNDAMENTALS/DHCP_Snooping.md
+    - Dynamic ARP Inspection: SECURITY FUNDAMENTALS/Dynamic_Arp_Inspection.md
+    - IPsec VPNs: SECURITY FUNDAMENTALS/IPsec_VPNs.md
+  - 🤖 Automation & Programmability:
+    - Introduction to Network Automation: AUTOMATION & PROGRAMMABILITY/Introduction_to_Network_Automation.md
+    - REST APIs: AUTOMATION & PROGRAMMABILITY/REST_APIs.md
+    - JSON, XML & YAML: AUTOMATION & PROGRAMMABILITY/JSON_XML_YAML.md
+    - Ansible, Puppet & Chef: AUTOMATION & PROGRAMMABILITY/Ansible_Puppet_Chef.md
+    - Software Defined Networking: AUTOMATION & PROGRAMMABILITY/Software_Defined_Networking.md
+    - AI/ML in Networking: AUTOMATION & PROGRAMMABILITY/AI_ML_in_Networking.md
+  - 📎 Supplementary:
+    - Intro to CLI: SUPPLEMENTARY/Intro_to_CLI.md
+    - Life of a Packet: SUPPLEMENTARY/Life_of_a_Packet.md
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Flux-Notes/CCNA-Notes

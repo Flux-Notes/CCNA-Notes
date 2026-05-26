@@ -1,121 +1,320 @@
-# Complete CCNA 200-300 Course Notes
+# 🌐 CCNA Notes
 
-This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 course.
-Each "Day" is broken down into individual chapters.
+> *"The network is the computer."*
+> — **John Gage, Sun Microsystems**
 
-Jeremy's IT Lab [Complete Course for the CCNA 200-300](https://www.youtube.com/watch?v=H8W9oMNSuwo&list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) 
+A structured, exam-ready documentation for the **Cisco Certified Network Associate (CCNA 200-301)** certification — built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and hosted on GitHub Pages.
 
-I've also created a separate custom [YouTube Playlist](https://www.youtube.com/watch?v=a1Im6GYaSno&list=PLeKkafR2n05H0FZNgcz2z56pMPooaskFr) of just the Course Labs for easy access.
-
-I also highly recommend his second set of [older labs](https://www.youtube.com/watch?v=XgcGcrLKu1A&list=PLxbwE86jKRgMQ4HTuaJ7yQgA2BoNwY9ct) for practice during, and after, finishing the course, for review.
-
-[Jeremy's MEGA Lab](https://www.youtube.com/watch?v=2p7-MluKAgE&list=PLeKkafR2n05G-C6sd19ZMKq7et__aDR1S) encompasses everything you will learn in his CCNA course
-
-
-To bulk download these course notes, use ```git clone https://github.com/Flux-Notes/CCNA-Notes.git```
-
-For browser based conversion of these .md format files, to PDF format, I recommend the online tool [Dillinger.io](https://dillinger.io/)
-For local conversion of these .md format files, to other friendly formats, I recommend the open source [Calibre](https://calibre-ebook.com/) ** Allows Bulk processing to mobile / iPad **
+![MkDocs](https://img.shields.io/badge/MkDocs-Material-blue?logo=materialformkdocs)
+![GitHub Pages](https://img.shields.io/badge/Hosted-GitHub%20Pages-222?logo=github)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-orange)
+![CCNA](https://img.shields.io/badge/Cisco-CCNA%20200--301-1BA0D7?logo=cisco&logoColor=white)
 
 ---
 
-## CCNA Exam Domain Index
+## 📚 Topics Covered
 
-### 1. Network Fundamentals
-| Topic | File Link |
-| --- | --- |
-| Network Devices | [Network_Devices.md](docs/NETWORK%20FUNDAMENTALS/Network_Devices.md) |
-| Interfaces and Cables (with PoE) | [Interfaces_and_Cables.md](docs/NETWORK%20FUNDAMENTALS/Interfaces_and_Cables.md) |
-| OSI Model and TCP/IP Suite | [OSI_Model_TCPSuite.md](docs/NETWORK%20FUNDAMENTALS/OSI_Model_TCPSuite.md) |
-| TCP and UDP | [TCP_and_UDP.md](docs/NETWORK%20FUNDAMENTALS/TCP_and_UDP.md) |
-| IPv4 Addressing Part 1 | [IPv4_Addressing_Part1.md](docs/NETWORK%20FUNDAMENTALS/IPv4_Addressing_Part1.md) |
-| IPv4 Addressing Part 2 | [IPv4_Addressing_Part2.md](docs/NETWORK%20FUNDAMENTALS/IPv4_Addressing_Part2.md) |
-| The IPv4 Header | [The_IPv4_Header.md](docs/NETWORK%20FUNDAMENTALS/The_IPv4_Header.md) |
-| IPv6 Part 1 | [IPv6_Part1.md](docs/NETWORK%20FUNDAMENTALS/IPv6_Part1.md) |
-| IPv6 Part 2 | [IPv6_Part2.md](docs/NETWORK%20FUNDAMENTALS/IPv6_Part2.md) |
-| IPv6 Part 3 | [IPv6_Part3.md](docs/NETWORK%20FUNDAMENTALS/IPv6_Part3.md) |
-| Subnetting Part 1 | [Subnetting_Part1.md](docs/NETWORK%20FUNDAMENTALS/Subnetting_Part1.md) |
-| Subnetting Part 2 | [Subnetting_Part2.md](docs/NETWORK%20FUNDAMENTALS/Subnetting_Part2.md) |
-| Subnetting (VLSM) Part 3 | [Subnetting_VLSM_Part3.md](docs/NETWORK%20FUNDAMENTALS/Subnetting_VLSM_Part3.md) |
-| LAN Architectures (with Spine-Leaf/Three-Tier) | [LAN_Architectures.md](docs/NETWORK%20FUNDAMENTALS/LAN_Architectures.md) |
-| WAN Architectures | [WAN_Architectures.md](docs/NETWORK%20FUNDAMENTALS/WAN_Architectures.md) |
-| Virtualization (Containers) | [Virtualization_Containers.md](docs/NETWORK%20FUNDAMENTALS/Virtualization_Containers.md) |
-| Virtualization (VRF) Part 3 | [Virtualization_VRF_Part3.md](docs/NETWORK%20FUNDAMENTALS/Virtualization_VRF_Part3.md) |
-| Virtualizations and Cloud Part 1 | [Virtualizations_and_Cloud_Part1.md](docs/NETWORK%20FUNDAMENTALS/Virtualizations_and_Cloud_Part1.md) |
-| Ethernet LAN Switching Part 1 | [Ethernet_LAN_Switching_Part1.md](docs/NETWORK%20FUNDAMENTALS/Ethernet_LAN_Switching_Part1.md) |
-| Ethernet LAN Switching Part 2 | [Ethernet_LAN_Switching_Part2.md](docs/NETWORK%20FUNDAMENTALS/Ethernet_LAN_Switching_Part2.md) |
-| Client OS IP Verification | [Client_OS_IP_Verification.md](docs/NETWORK%20FUNDAMENTALS/Client_OS_IP_Verification.md) |
+<details>
+<summary>🌐 Network Fundamentals</summary>
 
-### 2. Network Access
-| Topic | File Link |
-| --- | --- |
-| VLAN Part 1 | [VLAN_Part1.md](docs/NETWORK%20ACCESS/VLAN_Part1.md) |
-| VLAN Part 2 | [VLAN_Part2.md](docs/NETWORK%20ACCESS/VLAN_Part2.md) |
-| VLAN Part 3 | [VLAN_Part3.md](docs/NETWORK%20ACCESS/VLAN_Part3.md) |
-| DTP / VTP | [DTP_VTP.md](docs/NETWORK%20ACCESS/DTP_VTP.md) |
-| Switch Interfaces | [Switch_Interfaces.md](docs/NETWORK%20ACCESS/Switch_Interfaces.md) |
-| Spanning Tree Protocol Part 1 | [Spanning_Tree_Protocol_Part1.md](docs/NETWORK%20ACCESS/Spanning_Tree_Protocol_Part1.md) |
-| Spanning Tree Protocol Part 2 | [Spanning_Tree_Protocol_Part2.md](docs/NETWORK%20ACCESS/Spanning_Tree_Protocol_Part2.md) |
-| Rapid Spanning Tree Protocol | [Rapid_Spanning_Tree_Protocol.md](docs/NETWORK%20ACCESS/Rapid_Spanning_Tree_Protocol.md) |
-| EtherChannel | [Etherchannel.md](docs/NETWORK%20ACCESS/Etherchannel.md) |
-| CDP and LLDP | [CDP_and_LLDP.md](docs/NETWORK%20ACCESS/CDP_and_LLDP.md) |
-| Wireless Fundamentals | [Wireless_Fundamentals.md](docs/NETWORK%20ACCESS/Wireless_Fundamentals.md) |
-| Wireless Architectures | [Wireless_Architecutres.md](docs/NETWORK%20ACCESS/Wireless_Architecutres.md) |
-| Wireless Configuration | [Wireless_Configuration.md](docs/NETWORK%20ACCESS/Wireless_Configuration.md) |
-| Wireless Security | [Wireless_Security.md](docs/NETWORK%20ACCESS/Wireless_Security.md) |
-| QoS (Voice VLAN) | [QoS_VoiceLan.md](docs/NETWORK%20ACCESS/QoS_VoiceLan.md) |
+- Network Devices
+- Interfaces and Cables
+- OSI Model & TCP/IP Suite
+- Ethernet LAN Switching
+- IPv4 Addressing & Subnetting
+- The IPv4 Header
+- TCP and UDP
+- IPv6
+- LAN & WAN Architectures
+- Virtualization & Cloud
+- Client OS IP Verification
 
-### 3. IP Connectivity
-| Topic | File Link |
-| --- | --- |
-| Routing Fundamentals Part 1 | [Routing_Fundamentals_Part1.md](docs/IP%20CONNECTIVITY/Routing_Fundamentals_Part1.md) |
-| Static Routing Part 2 | [Static_Routing_Part2.md](docs/IP%20CONNECTIVITY/Static_Routing_Part2.md) |
-| Life of a Packet | [Life_of_a_Packet.md](docs/IP%20CONNECTIVITY/Life_of_a_Packet.md) |
-| Dynamic Routing | [DynamicRouting.md](docs/IP%20CONNECTIVITY/DynamicRouting.md) |
-| RIP and EIGRP | [RIP_and_EIGRP.md](docs/IP%20CONNECTIVITY/RIP_and_EIGRP.md) |
-| OSPF Part 1 | [OSPF_Part1.md](docs/IP%20CONNECTIVITY/OSPF_Part1.md) |
-| OSPF Part 2 | [OSPF_Part2.md](docs/IP%20CONNECTIVITY/OSPF_Part2.md) |
-| OSPF Part 3 | [OSPF_Part3.md](docs/IP%20CONNECTIVITY/OSPF_Part3.md) |
-| First Hop Redundancy Protocols | [First_Hop_Redundancy_Protocols.md](docs/IP%20CONNECTIVITY/First_Hop_Redundancy_Protocols.md) |
+</details>
 
-### 4. IP Services
-| Topic | File Link |
-| --- | --- |
-| DHCP | [DHCP.md](docs/IP%20SERVICES/DHCP.md) |
-| DNS | [DNS.md](docs/IP%20SERVICES/DNS.md) |
-| NAT (Static) Part 1 | [NAT_Static_Part1.md](docs/IP%20SERVICES/NAT_Static_Part1.md) |
-| NAT (Dynamic) Part 2 | [NAT_Dynamic_Part2.md](docs/IP%20SERVICES/NAT_Dynamic_Part2.md) |
-| NTP | [NTP.md](docs/IP%20SERVICES/NTP.md) |
-| SNMP | [SNMP.md](docs/IP%20SERVICES/SNMP.md) |
-| SYSLOG | [SYSLOG.md](docs/IP%20SERVICES/SYSLOG.md) |
-| QoS (Quality of Service) | [QoS_Quality_of_Service.md](docs/IP%20SERVICES/QoS_Quality_of_Service.md) |
-| SSH | [SSH.md](docs/IP%20SERVICES/SSH.md) |
-| FTP and TFTP | [FTP_and_TFTP.md](docs/IP%20SERVICES/FTP_and_TFTP.md) |
+<details>
+<summary>🔌 Network Access</summary>
 
-### 5. Security Fundamentals
-| Topic | File Link |
-| --- | --- |
-| Security Fundamentals | [Security_Fundamentals.md](docs/SECURITY%20FUNDAMENTALS/Security_Fundamentals.md) |
-| Standard Access Control Lists | [Standard_Access_Control_Lists.md](docs/SECURITY%20FUNDAMENTALS/Standard_Access_Control_Lists.md) |
-| Extended Access Control Lists | [Extended_Access_Control_Lists.md](docs/SECURITY%20FUNDAMENTALS/Extended_Access_Control_Lists.md) |
-| DHCP Snooping | [DHCP_Snooping.md](docs/SECURITY%20FUNDAMENTALS/DHCP_Snooping.md) |
-| Dynamic ARP Inspection | [Dynamic_Arp_Inspection.md](docs/SECURITY%20FUNDAMENTALS/Dynamic_Arp_Inspection.md) |
-| Port Security | [Port_Security.md](docs/SECURITY%20FUNDAMENTALS/Port_Security.md) |
-| AAA, TACACS+, and RADIUS | [AAA_TACACS_RADIUS.md](docs/SECURITY%20FUNDAMENTALS/AAA_TACACS_RADIUS.md) |
-| IPsec VPNs | [IPsec_VPNs.md](docs/SECURITY%20FUNDAMENTALS/IPsec_VPNs.md) |
+- Switch Interfaces
+- VLANs
+- DTP & VTP
+- Spanning Tree Protocol (STP)
+- Rapid Spanning Tree Protocol (RSTP)
+- EtherChannel
+- CDP and LLDP
+- QoS — Voice LAN
+- Wireless Fundamentals, Architectures, Security & Configuration
 
-### 6. Automation & Programmability
-| Topic | File Link |
-| --- | --- |
-| Introduction to Network Automation | [Introduction_to_Network_Automation.md](docs/AUTOMATION%20&%20PROGRAMMABILITY/Introduction_to_Network_Automation.md) |
-| Software Defined Networking | [Software_Defined_Networking.md](docs/AUTOMATION%20&%20PROGRAMMABILITY/Software_Defined_Networking.md) |
-| REST APIs | [REST_APIs.md](docs/AUTOMATION%20&%20PROGRAMMABILITY/REST_APIs.md) |
-| JSON, XML, and YAML | [JSON_XML_YAML.md](docs/AUTOMATION%20&%20PROGRAMMABILITY/JSON_XML_YAML.md) |
-| Ansible, Puppet, and Chef (with Terraform) | [Ansible_Puppet_Chef.md](docs/AUTOMATION%20&%20PROGRAMMABILITY/Ansible_Puppet_Chef.md) |
-| AI/ML in Networking | [AI_ML_in_Networking.md](docs/AUTOMATION%20&%20PROGRAMMABILITY/AI_ML_in_Networking.md) |
+</details>
 
-### Supplementary
-| Topic | File Link |
-| --- | --- |
-| Intro to CLI | [Intro_to_CLI.md](docs/SUPPLEMENTARY/Intro_to_CLI.md) |
-| Life of a Packet | [Life_of_a_Packet.md](docs/SUPPLEMENTARY/Life_of_a_Packet.md) |
+<details>
+<summary>🛣️ IP Connectivity</summary>
+
+- Routing Fundamentals
+- Static Routing
+- Dynamic Routing
+- RIP and EIGRP
+- OSPF (Parts 1–3)
+- First Hop Redundancy Protocols
+- Life of a Packet
+
+</details>
+
+<details>
+<summary>⚙️ IP Services</summary>
+
+- DNS
+- DHCP
+- NAT (Static & Dynamic)
+- NTP
+- SNMP
+- SYSLOG
+- FTP and TFTP
+- SSH
+- QoS — Quality of Service
+
+</details>
+
+<details>
+<summary>🔒 Security Fundamentals</summary>
+
+- Security Fundamentals
+- Standard & Extended ACLs
+- AAA, TACACS & RADIUS
+- Port Security
+- DHCP Snooping
+- Dynamic ARP Inspection
+- IPsec VPNs
+
+</details>
+
+<details>
+<summary>🤖 Automation & Programmability</summary>
+
+- Introduction to Network Automation
+- REST APIs
+- JSON, XML & YAML
+- Ansible, Puppet & Chef
+- Software Defined Networking (SDN)
+- AI/ML in Networking
+
+</details>
+
+---
+
+## 🛠️ Built With
+
+| Tool | Purpose |
+|------|---------|
+| [MkDocs](https://www.mkdocs.org/) | Static site generator |
+| [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) | Theme |
+| [GitHub Pages](https://pages.github.com/) | Hosting |
+| Markdown | Content writing |
+
+---
+
+## 🚀 Run Locally
+
+Follow these steps to run the project on your machine:
+
+### 1. Clone the repo
+```bash
+git clone https://github.com/Flux-Notes/CCNA-Notes.git
+cd CCNA-Notes
+```
+
+### 2. Create & activate virtual environment
+```bash
+python -m venv venv
+
+# Mac/Linux
+source venv/bin/activate
+
+# Windows
+venv\Scripts\activate
+```
+
+### 3. Install dependencies
+```bash
+pip install mkdocs mkdocs-material
+```
+
+### 4. Preview locally
+```bash
+mkdocs serve
+```
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
+
+### 5. Deploy to GitHub Pages
+```bash
+mkdocs gh-deploy
+```
+
+---
+
+## 📁 Project Structure
+
+```
+CCNA-Notes/
+├── docs/
+│   ├── index.md
+│   ├── NETWORK FUNDAMENTALS/
+│   │   ├── Network_Devices.md
+│   │   ├── Interfaces_and_Cables.md
+│   │   └── ...
+│   ├── NETWORK ACCESS/
+│   │   ├── VLAN_Part1.md
+│   │   └── ...
+│   ├── IP CONNECTIVITY/
+│   │   ├── OSPF_Part1.md
+│   │   └── ...
+│   ├── IP SERVICES/
+│   │   ├── DHCP.md
+│   │   └── ...
+│   ├── SECURITY FUNDAMENTALS/
+│   │   ├── Standard_Access_Control_Lists.md
+│   │   └── ...
+│   ├── AUTOMATION & PROGRAMMABILITY/
+│   │   ├── REST_APIs.md
+│   │   └── ...
+│   └── SUPPLEMENTARY/
+│       ├── Intro_to_CLI.md
+│       └── Life_of_a_Packet.md
+├── mkdocs.yml
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome and appreciated! Whether it's fixing a typo, improving an explanation, or adding new examples — every bit helps. 🙌
+
+### ✅ What You Can Contribute
+
+- Fix typos or grammar mistakes
+- Improve or simplify existing explanations
+- Add better code examples, diagrams, or topology images
+- Add missing topics or subtopics
+- Fix broken links or formatting issues
+
+---
+
+### 📋 Contribution Steps
+
+**1. Fork the repository**
+
+Click the **Fork** button at the top right of this page.
+
+**2. Clone your fork**
+```bash
+git clone https://github.com/your-username/CCNA-Notes.git
+cd CCNA-Notes
+```
+
+**3. Create a new branch**
+```bash
+git checkout -b your-branch-name
+# Example: git checkout -b fix/ospf-typo
+# Example: git checkout -b add/eigrp-examples
+```
+
+**4. Set up the project locally**
+```bash
+python -m venv venv
+source venv/bin/activate     # Mac/Linux
+venv\Scripts\activate        # Windows
+
+pip install mkdocs mkdocs-material
+```
+
+**5. Make your changes**
+
+Edit the relevant `.md` file inside the `docs/` folder.
+
+**6. Preview your changes**
+```bash
+mkdocs serve
+```
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) and verify everything looks correct.
+
+**7. Commit your changes**
+```bash
+git add .
+git commit -m "fix: corrected OSPF metric calculation in OSPF_Part2.md"
+```
+
+**8. Push to your fork**
+```bash
+git push origin your-branch-name
+```
+
+**9. Open a Pull Request**
+
+Go to the original repo on GitHub and click **"New Pull Request"**. Describe what you changed and why.
+
+---
+
+### 📝 Commit Message Format
+
+Please follow this format for commit messages:
+
+| Prefix | When to use |
+|--------|-------------|
+| `fix:` | Bug fix, typo correction |
+| `add:` | New content or topic added |
+| `update:` | Improving existing content |
+| `remove:` | Removing outdated content |
+| `style:` | Formatting changes only |
+
+**Examples:**
+```
+fix: corrected subnet mask example in IPv4_Addressing_Part1.md
+add: added wildcard mask examples in Extended_Access_Control_Lists.md
+update: improved OSPF DR/BDR explanation in OSPF_Part2.md
+style: fixed code block formatting in Static_Routing_Part2.md
+```
+
+---
+
+### 🗂️ Writing Style Guide
+
+To keep the docs consistent, please follow these guidelines when writing content:
+
+- Use **simple, clear language** — assume the reader is new to networking
+- Always include a **config example** or diagram where applicable
+- Add **expected output** after every command block
+- Use admonitions for tips, warnings, and notes:
+  ```
+  !!! tip "Title"
+      Your tip here.
+
+  !!! warning "Title"
+      Your warning here.
+
+  !!! info "Title"
+      Your info here.
+  ```
+- Use **tables** for comparisons (e.g., OSPF vs EIGRP)
+- Keep examples **short and focused**
+
+---
+
+### 🐛 Reporting Issues
+
+Found a mistake or something that can be improved?
+
+1. Go to the [Issues](https://github.com/Flux-Notes/CCNA-Notes/issues) tab
+2. Click **"New Issue"**
+3. Describe the problem clearly with the file name and what needs to be fixed
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+⭐ If you find this helpful, give it a star — it keeps the motivation going!
